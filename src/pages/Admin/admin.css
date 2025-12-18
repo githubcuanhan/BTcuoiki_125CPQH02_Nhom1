@@ -1,0 +1,105 @@
+.navbar {
+    background-color: green;
+}
+.navbar .form-control {
+    width: 100%;
+}
+.navbar-nav .nav-link {
+    color: white !important;
+}
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+.navbar-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+.search-form {
+    flex-grow: 1;
+    margin: 0 20px;
+}
+.input-group .form-control {
+    flex: 1;
+}
+.sidebar {
+    padding: 0 60px; /* Padding đều hai bên cho sidebar */
+}
+.navbar-nav {
+    white-space: nowrap;
+}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+.navbar-collapse {
+    flex-grow: 0;
+}
+.icon-spacing {
+    margin-right: 5px;
+}
+.divider {
+    width: 0; /* Đặt chiều rộng là 0 để sử dụng border */
+    border-left: 1px solid #ccc; /* Sử dụng border-left để tạo đường phân cách */
+    height: 100vh; /* Chiều cao của đường phân cách để nó kéo dài hết chiều cao màn hình */
+    margin: 0; /* Đặt margin là 0 */
+}
+@media (max-width: 900px) {
+    .divider {
+        display: none; /* Ẩn phần tử khi kích thước màn hình nhỏ hơn hoặc bằng 900px */
+    }
+}
+.modal-content-admin {
+    height: 100% !important;
+}
+/* Container that holds both the chat button and popup */
+.chat-widget-container {
+    position: fixed;
+    bottom: 20px;      /* 20px from the bottom of the screen */
+    right: 20px;       /* 20px from the right edge of the screen */
+    z-index: 1000;     /* Ensure it's above other content */
+    display: flex;
+    flex-direction: column; /* Stack the chat button and popup vertically */
+    align-items: flex-end;  /* Align everything to the right */
+}
+
+/* Floating chat button */
+.chat-widget-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #007bff;  /* Blue background for the button */
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;         /* Makes the button round */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    cursor: pointer;
+    font-size: 24px;
+    transition: transform 0.3s; /* Smooth scale transition */
+}
+
+/* Button hover effect */
+.chat-widget-button:hover {
+    transform: scale(1.1); /* Slight scale increase on hover */
+}
+
+/* Optional icon inside the button */
+.chat-widget-button i {
+    margin-right: 0px; /* Center the icon inside the button */
+}
+
+/* Chat popup style */
+.chat-widget-popup {
+    position: fixed;
+    bottom: 100px;   /* 100px above the button for spacing */
+    right: 20px;     /* Aligns the popup with the right edge */
+    z-index: 1001;   /* Ensure chat popup appears above other elements */
+    width: 350px;    /* Chatbox width */
+    height: 400px;   /* Chatbox height */
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1); /* Shadow for popup */
+    background-color: white;  /* White background */
+    border-radius: 10px;      /* Rounded corners */
+    padding: 10px;            /* Padding for content inside */
+}
